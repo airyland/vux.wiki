@@ -20,5 +20,5 @@ text | string |  | 动态按钮文字绑定
 > 当希望动态改变按钮文字时，请使用`text`属性
 
 ```
-<btn :text.sync="sometext" @click="this.sometext='processing'"></btn>
+<btn :text="sometext" @click="this.sometext='processing'"></btn>
 ```
