@@ -1,1 +1,1 @@
-Welcome to the vuee wiki!
+Welcome to the vux wiki!
